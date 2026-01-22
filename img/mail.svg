@@ -1,0 +1,5 @@
+<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24.000000" height="24.000000" fill="none">
+	<rect id="mail" width="24.000000" height="24.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" fill-opacity="0" />
+	<path id="Vector" d="M20 4C21.1 4 22 4.9 22 6L22 18C22 19.1 21.1 20 20 20L4 20C2.9 20 2 19.1 2 18L2 6C2 4.9 2.9 4 4 4L20 4Z" fill-rule="nonzero" stroke="rgb(149,149,149)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.000000" />
+	<path id="Vector" d="M22 6L12 13L2 6" fill-rule="nonzero" stroke="rgb(149,149,149)" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.000000" />
+</svg>

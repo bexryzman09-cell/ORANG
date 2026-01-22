@@ -1,0 +1,10 @@
+<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24.000000" height="24.000000" fill="none">
+	<rect id="Download" width="24.000000" height="24.000000" x="0.000000" y="0.000000" fill="rgb(255,255,255)" fill-opacity="0" />
+	<g id="Iconly/Light/Download">
+		<g id="Downlaod">
+			<path id="Stroke-1" d="M12.041 0L0 0" stroke="rgb(255,255,255)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.500000" transform="matrix(-1.83697e-16,1,-1,-1.83697e-16,12.1222,3.39502)" />
+			<path id="Stroke-3" d="M0 0L2.928 2.916L0 5.832" fill-rule="evenodd" stroke="rgb(255,255,255)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.500000" transform="matrix(-1.83697e-16,1,-1,-1.83697e-16,15.0382,12.5083)" />
+			<path id="Stroke-4" d="M0 4.617L0 3.684C0 1.649 1.649 0 3.685 0L8.569 0C10.599 0 12.244 1.645 12.244 3.675L12.244 14.815C12.244 16.85 10.594 18.5 8.559 18.5L3.674 18.5C1.645 18.5 0 16.854 0 14.825L0 13.883" fill-rule="evenodd" stroke="rgb(255,255,255)" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.500000" transform="matrix(-1.83697e-16,1,-1,-1.83697e-16,21.372,8.12793)" />
+		</g>
+	</g>
+</svg>

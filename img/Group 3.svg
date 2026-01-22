@@ -1,0 +1,12 @@
+<svg viewBox="0 0 130 130" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="130.000000" height="130.000000" fill="none" customFrame="#000000">
+	<defs>
+		<linearGradient id="paint_linear_0" x1="3.40116119" x2="123.953468" y1="12.2641907" y2="109.150986" gradientUnits="userSpaceOnUse">
+			<stop stop-color="rgb(253,111,0)" offset="0" stop-opacity="1" />
+			<stop stop-color="rgb(228,100,0)" offset="1" stop-opacity="1" />
+		</linearGradient>
+	</defs>
+	<g id="Group 3">
+		<path id="Ellipse 3" d="M65 0C100.899 0 130 29.1015 130 65C130 100.899 100.899 130 65 130C29.1015 130 0 100.899 0 65C0 29.1015 29.1015 0 65 0ZM65 13C93.7188 13 117 36.2812 117 65C117 93.7188 93.7188 117 65 117C36.2812 117 13 93.7188 13 65C13 36.2812 36.2812 13 65 13Z" fill="rgb(217,217,217)" fill-opacity="0.200000003" fill-rule="evenodd" />
+		<path id="Ellipse 4" d="M65 0C100.899 0 130 29.1015 130 65C130 100.899 100.899 130 65 130C29.1015 130 0 100.899 0 65C0 29.1015 29.1015 0 65 0ZM65 13C93.7188 13 117 36.2812 117 65C117 93.7188 93.7188 117 65 117C36.2812 117 13 93.7188 13 65C13 36.2812 36.2812 13 65 13Z" fill="url(#paint_linear_0)" fill-rule="evenodd" />
+	</g>
+</svg>
