@@ -1,11 +1,19 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Gravitas+One&family=Roboto:ital,wght@0,100..900;1,100..900&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
+html {
+  scroll-behavior: smooth;
+}
+
 
 body {
     background-color: rgba(18, 18, 18, 1);
+      font-family: "Roboto", sans-serif;
 }
 
 .contener {
@@ -24,7 +32,7 @@ body {
 }
 
 .nav_navigater {
-    width: 653px;
+    width: 670px;
     height: 24px;
 
     margin-left: 203px;
